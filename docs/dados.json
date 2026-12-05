@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2026-12-04T15:06:17-03:00",
+ "gerado_em": "2026-12-05T15:07:55-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -34,45 +34,31 @@
   ]
  },
  "coleta": {
-  "chamadas": 52,
+  "chamadas": 54,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 2562,
+  "recebidos": 2671,
   "fora_do_estado": 0,
-  "fora_da_regiao": 2322,
+  "fora_da_regiao": 2419,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
  "por_ramo": {
-  "Outros": 43,
-  "Construção e obras": 43,
-  "Saúde": 38,
-  "Serviços gerais": 28,
-  "Veículos, peças e pneus": 21,
+  "Construção e obras": 46,
+  "Outros": 45,
+  "Saúde": 39,
+  "Serviços gerais": 32,
+  "Veículos, peças e pneus": 22,
   "Alimentos": 17,
   "Móveis e equipamentos": 17,
   "Limpeza e higiene": 10,
   "Informática": 7,
   "Papelaria e escritório": 6,
+  "Agro e jardinagem": 5,
   "Gráfica e eventos": 4,
-  "Agro e jardinagem": 4,
   "Uniformes e têxteis": 2
  },
  "itens": [
-  {
-   "id": "76208487000164-1-000293/2026",
-   "orgao": "MUNICIPIO DE PALOTINA",
-   "cidade": "Palotina",
-   "uf": "PR",
-   "objeto": "CADASTRAMENTO DE PROFISSIONAIS DAS ÁREAS DE COMUNICAÇÃO, PUBLICIDADE OU MARKETING, DESTINADO À FORMAÇÃO DA RELAÇÃO DE NOMES QUE SERÁ SUBMETIDA A SORTEIO PÚBLICO PARA COMPOSIÇÃO DA SUBCOMISSÃO TÉCNICA DA FUTURA LICITAÇÃO DE SERVIÇOS DE PUBLICIDADE E PROPAGANDA.",
-   "modalidade": "Credenciamento",
-   "valor": 0.03,
-   "encerra": "2026-12-04T23:59:00-03:00",
-   "publicado": "2026-09-14T14:45:16-03:00",
-   "ramo": "Gráfica e eventos",
-   "link": "https://pncp.gov.br/app/editais/76208487000164/2026/293",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCADASTRAMENTO DE PROFISSIONAIS DAS ÁREAS DE COMUNICAÇÃO, PUBLICIDADE OU MARKETING, DESTINADO À FORMAÇÃO DA RELAÇÃO DE NOMES QUE SERÁ SUBMETIDA A SORTEIO PÚBLICO PARA COMPOSIÇÃO DA SUBCOMISSÃO TÉCNICA DA FUTURA LICITAÇÃO DE SERVIÇOS DE PUBLICIDADE E PROPAGANDA.\nValor estimado: R$ 0,03\nPropostas até: 04/12/2026 às 23h59\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/293"
-  },
   {
    "id": "00394452000103-1-024503/2026",
    "orgao": "COMANDO DO EXERCITO",
@@ -968,6 +954,34 @@
    "ramo": "Alimentos",
    "link": "https://pncp.gov.br/app/editais/76205806000188/2026/264",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nRegistro de Preços, pelo período de 12 (doze) meses, para aquisição de Gêneros Alimentícios para atender a demanda da Cozinha Social, Secretarias Municipais e Departamentos, Restaurantes Populares, Casas Abrigo, Unidades de Atendimento da Proteção Social Básica e Proteção Social …\nValor estimado: R$ 29.046.334,45\nPropostas até: 10/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/264"
+  },
+  {
+   "id": "95594800000194-1-000113/2026",
+   "orgao": "MUNICIPIO DE ANAHY",
+   "cidade": "Anahy",
+   "uf": "PR",
+   "objeto": "Contratação de empresa especializada na prestação de serviços de turismo e transporte de passageiros, para realização de passeio turístico destinado aos idosos atendidos pelo Centro de Convivência do Idoso (CCI) do Município de Anahy/PR, com destino ao Parque Aquático de Itaipulândia, localizado no Município de Itaipulândia/PR, em 11 de dezembro de 2026, compreendendo o transporte de ida e volta de 100 (cem) pessoas em ônibus leito turismo, os ingressos de acesso ao parque para 140 (cento e quarenta) pessoas, o almoço para 140 (cento e quarenta) pessoas e o acompanhamento de guia de turismo durante todo o passeio, contemplando todos os serviços necessários à adequada execução da viagem. As especificações, os quantitativos e as condições de execução constam do Anexo I - Termo de Referência.",
+   "modalidade": "Dispensa",
+   "valor": 31500.0,
+   "encerra": "2026-12-10T08:00:00-03:00",
+   "publicado": "2026-12-04T12:50:54-03:00",
+   "ramo": "Serviços gerais",
+   "link": "https://pncp.gov.br/app/editais/95594800000194/2026/113",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE ANAHY (Anahy/PR)\n\nContratação de empresa especializada na prestação de serviços de turismo e transporte de passageiros, para realização de passeio turístico destinado aos idosos atendidos pelo Centro de Convivência do Idoso (CCI) do Município de Anahy/PR, com destino ao Parque Aquático de Itaipulâ…\nValor estimado: R$ 31.500,00\nPropostas até: 10/12/2026 às 08h00\nTipo: Dispensa\n\nEdital: https://pncp.gov.br/app/editais/95594800000194/2026/113"
+  },
+  {
+   "id": "00394452000103-1-025840/2026",
+   "orgao": "COMANDO DO EXERCITO",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "objeto": "Contratação de Serviço de Manutenção para Pranchas de Transporte de Blindados - substituição do assoalho de madeira 02 (Duas) pranchas de transporte de blindados (marcas Randon e/ou Morumbi), bem como aquisição de peças, materiais e acessórios novos, sem uso anterior e sem recondicionamento, com as mesmas especificações técnicas e padrões de qualidade daqueles produzidos pelos respectivos fabricantes, para atender às demandas operacionais da frota da 15ª Brigada de Infantaria Mecanizada.",
+   "modalidade": "Dispensa",
+   "valor": 47333.32,
+   "encerra": "2026-12-10T08:00:00-03:00",
+   "publicado": "2026-12-04T15:54:38-03:00",
+   "ramo": "Serviços gerais",
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25840",
+   "mensagem": "🔔 *Nova oportunidade para você*\nCOMANDO DO EXERCITO (Cascavel/PR)\n\nContratação de Serviço de Manutenção para Pranchas de Transporte de Blindados - substituição do assoalho de madeira 02 (Duas) pranchas de transporte de blindados (marcas Randon e/ou Morumbi), bem como aquisição de peças, materiais e acessórios novos, sem uso anterior e sem recond…\nValor estimado: R$ 47.333,32\nPropostas até: 10/12/2026 às 08h00\nTipo: Dispensa\n\nEdital: https://pncp.gov.br/app/editais/00394452000103/2026/25840"
   },
   {
    "id": "76208834000159-1-000458/2026",
@@ -2244,6 +2258,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nREGISTRO DE PREÇOS para aquisição de mudas de flores, plantas, insumos, demais materiais, prestação de serviços de jardinagem, bem como fornecimento e plantio de grama, destinados à revitalização, implantação e manutenção de canteiros, praças e demais áreas públicas do Município …\nValor estimado: R$ 3.155.655,06\nPropostas até: 17/12/2026 às 07h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/169"
   },
   {
+   "id": "76205814000124-1-000330/2026",
+   "orgao": "MUNICIPIO DE MARECHAL CANDIDO RONDON",
+   "cidade": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "objeto": "Registro de preços para a aquisição de pedra brita 01, 02 e 03, pedra marroada, pedriscos e pó de pedra para atender a demanda das Secretarias Municipais e o SAAE.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 1239740.37,
+   "encerra": "2026-12-17T07:45:00-03:00",
+   "publicado": "2026-12-04T13:42:54-03:00",
+   "ramo": "Outros",
+   "link": "https://pncp.gov.br/app/editais/76205814000124/2026/330",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MARECHAL CANDIDO RONDON (Marechal Cândido Rondon/PR)\n\nRegistro de preços para a aquisição de pedra brita 01, 02 e 03, pedra marroada, pedriscos e pó de pedra para atender a demanda das Secretarias Municipais e o SAAE.\nValor estimado: R$ 1.239.740,37\nPropostas até: 17/12/2026 às 07h45\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205814000124/2026/330"
+  },
+  {
    "id": "08885069000151-1-000014/2026",
    "orgao": "FUNDO MUNICIPAL DE TRANSITO DE TOLEDO",
    "cidade": "Toledo",
@@ -2284,6 +2312,20 @@
    "ramo": "Construção e obras",
    "link": "https://pncp.gov.br/app/editais/95595013000167/2026/59",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE IGUATU (Iguatu/PR)\n\nContratação de empresa especializada para a execução de serviços remanescentes e complementares de engenharia civil, visando à continuidade da execução de 10 (dez) unidades habitacionais de interesse social (com área de 39,06 m² cada), situadas na Quadra 05, Lotes 01 a 10, do Lot…\nValor estimado: R$ 108.616,86\nPropostas até: 17/12/2026 às 08h00\nTipo: Concorrência - Eletrônica\n\nEdital: https://pncp.gov.br/app/editais/95595013000167/2026/59"
+  },
+  {
+   "id": "80869621000145-1-000076/2026",
+   "orgao": "MUNICIPIO DE CAMPO BONITO",
+   "cidade": "Campo Bonito",
+   "uf": "PR",
+   "objeto": "Aquisicao de medicamentos destinados a dispensacao em atendimento ambulatorial nas Farmacias Municipais e nas Unidades Basicas de Saude  UBS   bem como de materiais farmacologicos descartaveis para suporte aos procedimentos assistenciais realizados na Rede Municipal de Saude de Campo Bonito   PR.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 1386971.0,
+   "encerra": "2026-12-17T08:00:00-03:00",
+   "publicado": "2026-12-04T15:54:48-03:00",
+   "ramo": "Saúde",
+   "link": "https://pncp.gov.br/app/editais/80869621000145/2026/76",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CAMPO BONITO (Campo Bonito/PR)\n\nAquisicao de medicamentos destinados a dispensacao em atendimento ambulatorial nas Farmacias Municipais e nas Unidades Basicas de Saude  UBS   bem como de materiais farmacologicos descartaveis para suporte aos procedimentos assistenciais realizados na Rede Municipal de Saude de C…\nValor estimado: R$ 1.386.971,00\nPropostas até: 17/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/80869621000145/2026/76"
   },
   {
    "id": "76208834000159-1-000405/2026",
@@ -2496,6 +2538,34 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nAquisição de mesa oficial para a modalidade de tênis de mesa.\nValor estimado: R$ 13.238,44\nPropostas até: 17/12/2026 às 09h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/173"
   },
   {
+   "id": "78680337000184-1-000506/2026",
+   "orgao": "UNIVERSIDADE ESTADUAL DO OESTE DO PARANA",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "objeto": "Empreitada por preço unitário para a construção do Bloco J, do Hospital Universitário do Oeste do Paraná - HUOP, da UNIOESTE.",
+   "modalidade": "Concorrência - Presencial",
+   "valor": 35254180.0,
+   "encerra": "2026-12-17T09:30:00-03:00",
+   "publicado": "2026-12-04T12:00:01-03:00",
+   "ramo": "Construção e obras",
+   "link": "https://pncp.gov.br/app/editais/78680337000184/2026/506",
+   "mensagem": "🔔 *Nova oportunidade para você*\nUNIVERSIDADE ESTADUAL DO OESTE DO PARANA (Cascavel/PR)\n\nEmpreitada por preço unitário para a construção do Bloco J, do Hospital Universitário do Oeste do Paraná - HUOP, da UNIOESTE.\nValor estimado: R$ 35.254.180,00\nPropostas até: 17/12/2026 às 09h30\nTipo: Concorrência - Presencial\n\nEdital: https://pncp.gov.br/app/editais/78680337000184/2026/506"
+  },
+  {
+   "id": "76206481000158-1-000174/2026",
+   "orgao": "MUNICIPIO DE MEDIANEIRA",
+   "cidade": "Medianeira",
+   "uf": "PR",
+   "objeto": "Contratação de empresa especializada para o fornecimento de veículos automotores, zero quilômetro, destinados a atender às necessidades da Secretaria de Assistência Social do Município de Medianeira/PR.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 413831.0,
+   "encerra": "2026-12-17T13:30:00-03:00",
+   "publicado": "2026-12-04T16:26:00-03:00",
+   "ramo": "Veículos, peças e pneus",
+   "link": "https://pncp.gov.br/app/editais/76206481000158/2026/174",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nContratação de empresa especializada para o fornecimento de veículos automotores, zero quilômetro, destinados a atender às necessidades da Secretaria de Assistência Social do Município de Medianeira/PR.\nValor estimado: R$ 413.831,00\nPropostas até: 17/12/2026 às 13h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/174"
+  },
+  {
    "id": "00944673000108-1-000060/2025",
    "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DO PARANA",
    "cidade": "Cascavel",
@@ -2594,6 +2664,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TRES BARRAS DO PARANA (Três Barras do Paraná/PR)\n\nCONTRATACAO DE EMPRESA PARA FORNECIMENTO DE EQUIPAMENTOS E MATERIAIS PERMANENTES DESTINADOS AO CUMPRIMENTO DAS EMENDAS IMPOSITIVAS CONSIGNADAS NO ORCAMENTO MUNICIPAL.\nValor estimado: R$ 462.673,84\nPropostas até: 18/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121936000168/2026/103"
   },
   {
+   "id": "76206465000165-1-000186/2026",
+   "orgao": "MUNICIPIO DE MATELANDIA",
+   "cidade": "Matelândia",
+   "uf": "PR",
+   "objeto": "AQUISIÇÃO DE “SISTEMA DE ENSINO”, COMPOSTO POR MATERIAIS DIDÁTICOS E PEDAGÓGICOS IMPRESSOS PARA ESTUDANTES E PROFESSORES, ASSESSORIA PEDAGÓGICA PRESENCIAL E/OU A DISTÂNCIA, PLATAFORMA EDUCACIONAL E SISTEMA DE AVALIAÇÃO PARA AS ESCOLAS MUNICIPAIS DA REDE PÚBLICA MUNICIPAL DE ENSINO, PARA O ANO LETIVO DE 2027, EM ATENDIMENTO A SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 956929.25,
+   "encerra": "2026-12-18T08:00:00-03:00",
+   "publicado": "2026-12-04T10:49:56-03:00",
+   "ramo": "Gráfica e eventos",
+   "link": "https://pncp.gov.br/app/editais/76206465000165/2026/186",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MATELANDIA (Matelândia/PR)\n\nAQUISIÇÃO DE “SISTEMA DE ENSINO”, COMPOSTO POR MATERIAIS DIDÁTICOS E PEDAGÓGICOS IMPRESSOS PARA ESTUDANTES E PROFESSORES, ASSESSORIA PEDAGÓGICA PRESENCIAL E/OU A DISTÂNCIA, PLATAFORMA EDUCACIONAL E SISTEMA DE AVALIAÇÃO PARA AS ESCOLAS MUNICIPAIS DA REDE PÚBLICA MUNICIPAL DE ENSIN…\nValor estimado: R$ 956.929,25\nPropostas até: 18/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206465000165/2026/186"
+  },
+  {
    "id": "76208834000159-1-000435/2026",
    "orgao": "MUNICIPIO DE CAPITAO LEONIDAS MARQUES",
    "cidade": "Capitão Leônidas Marques",
@@ -2662,6 +2746,48 @@
    "ramo": "Agro e jardinagem",
    "link": "https://pncp.gov.br/app/editais/76205814000124/2026/327",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MARECHAL CANDIDO RONDON (Marechal Cândido Rondon/PR)\n\nRegistro de preços para a contratação de serviços de corte de grama, capina e roçadas em praças, parques, avenidas, encostas de logradouros e terrenos públicos, na sede e nos distritos do município.\nValor estimado: R$ 3.920.757,15\nPropostas até: 18/12/2026 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205814000124/2026/327"
+  },
+  {
+   "id": "78121878000172-1-000275/2026",
+   "orgao": "MUNICIPIO DE CAFELANDIA",
+   "cidade": "Cafelândia",
+   "uf": "PR",
+   "objeto": "Registro de Preços para futura e eventual aquisição parcelada de Concreto Asfáltico Usinado a Quente (CAUQ), preparado para aplicação a frio, acondicionado em sacas de 25 kg, destinado à manutenção, conservação e recuperação da malha viária do Município de Cafelândia/PR, mediante fornecimento e entrega, conforme especificações, quantitativos e condições estabelecidos no Termo de Referência (Anexo I).",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 110375.0,
+   "encerra": "2026-12-18T08:30:00-03:00",
+   "publicado": "2026-12-04T10:08:26-03:00",
+   "ramo": "Construção e obras",
+   "link": "https://pncp.gov.br/app/editais/78121878000172/2026/275",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CAFELANDIA (Cafelândia/PR)\n\nRegistro de Preços para futura e eventual aquisição parcelada de Concreto Asfáltico Usinado a Quente (CAUQ), preparado para aplicação a frio, acondicionado em sacas de 25 kg, destinado à manutenção, conservação e recuperação da malha viária do Município de Cafelândia/PR, mediante…\nValor estimado: R$ 110.375,00\nPropostas até: 18/12/2026 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121878000172/2026/275"
+  },
+  {
+   "id": "80881931000185-1-000091/2026",
+   "orgao": "MUNICIPIO DE IBEMA",
+   "cidade": "Ibema",
+   "uf": "PR",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS COM FORNECIMENTO E INSTALAÇÃO DE CERCAMENTO COM GRADE DE FERRO E PORTÃO FRONTAL DO TIPO GRADIL NO CMEI IOLANDA STADLER LOVATO,  E  FORNECIMENTO E INSTALAÇÃO DE CERCAMENTO LATERAL NO CAMPO DE FUTEBOL SETE, LOCALIZADO NA RUA TOLEDO, ESQUINA COM A RUA SÃO PAULO, BAIRRO JARDIM UNIÃO, NO MUNICÍPIO DE IBEMA/PR, CONFORME MEMORIAL DESCRITIVO, PROJETOS, PLANILHA ORÇAMENTÁRIA E CRONOGRAMA FÍSICO FINANCEIRO.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 49406.06,
+   "encerra": "2026-12-18T08:30:00-03:00",
+   "publicado": "2026-12-04T10:50:09-03:00",
+   "ramo": "Outros",
+   "link": "https://pncp.gov.br/app/editais/80881931000185/2026/91",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE IBEMA (Ibema/PR)\n\nCONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS COM FORNECIMENTO E INSTALAÇÃO DE CERCAMENTO COM GRADE DE FERRO E PORTÃO FRONTAL DO TIPO GRADIL NO CMEI IOLANDA STADLER LOVATO,  E  FORNECIMENTO E INSTALAÇÃO DE CERCAMENTO LATERAL NO CAMPO DE FUTEBOL SETE, LOCALIZADO NA RUA TOLEDO, …\nValor estimado: R$ 49.406,06\nPropostas até: 18/12/2026 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/80881931000185/2026/91"
+  },
+  {
+   "id": "78121878000172-1-000276/2026",
+   "orgao": "MUNICIPIO DE CAFELANDIA",
+   "cidade": "Cafelândia",
+   "uf": "PR",
+   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE CONCRETO ASFÁLTICO USINADO A QUENTE (CAUQ), PREPARADO PARA APLICAÇÃO A FRIO, ACONDICIONADO EM SACAS DE 25 KG, DESTINADO À MANUTENÇÃO, CONSERVAÇÃO E RECUPERAÇÃO DA MALHA VIÁRIA DO MUNICÍPIO DE CAFELÂNDIA/PR, MEDIANTE FORNECIMENTO E ENTREGA, CONFORME ESPECIFICAÇÕES, QUANTITATIVOS E CONDIÇÕES ESTABELECIDOS NO TERMO DE REFERÊNCIA (ANEXO I).",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 110375.0,
+   "encerra": "2026-12-18T08:30:00-03:00",
+   "publicado": "2026-12-04T11:42:25-03:00",
+   "ramo": "Construção e obras",
+   "link": "https://pncp.gov.br/app/editais/78121878000172/2026/276",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CAFELANDIA (Cafelândia/PR)\n\nREGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO PARCELADA DE CONCRETO ASFÁLTICO USINADO A QUENTE (CAUQ), PREPARADO PARA APLICAÇÃO A FRIO, ACONDICIONADO EM SACAS DE 25 KG, DESTINADO À MANUTENÇÃO, CONSERVAÇÃO E RECUPERAÇÃO DA MALHA VIÁRIA DO MUNICÍPIO DE CAFELÂNDIA/PR, MEDIANTE…\nValor estimado: R$ 110.375,00\nPropostas até: 18/12/2026 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121878000172/2026/276"
   },
   {
    "id": "76208867000107-1-000722/2026",
@@ -2846,6 +2972,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nRegistro de Preços, pelo período de 12 (doze) meses, para a eventual aquisição de plantas medicinais rasuradas (chás), fracionadas em embalagens de no mínimo 20 g e no máximo de 50 g. Os insumos destinam-se ao atendimento dos pacientes assistidos pelas Farmácias Públicas, conform…\nValor estimado: R$ 19.952,40\nPropostas até: 21/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/279"
   },
   {
+   "id": "00879976000186-1-000034/2026",
+   "orgao": "CONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR",
+   "cidade": "Medianeira",
+   "uf": "PR",
+   "objeto": "Fornecimento de solução tecnológica integrada para gestão pública, incluindo sistemas nativos de plataforma web, operacionalizados em ambiente de nuvem (Internet), com acesso remoto via navegador web, garantindo a centralização e eficiência das operações administrativas, contemplando no mínimo: instalação, configuração, parametrização, customização, implantação, conversão, migração de dados, treinamento, capacitação e serviços de manutenção mensal para alterações corretivas, legais e evolutivas, bem como, atendimento e suporte técnico remoto",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 147699.92,
+   "encerra": "2026-12-21T08:00:00-03:00",
+   "publicado": "2026-12-04T10:25:53-03:00",
+   "ramo": "Serviços gerais",
+   "link": "https://pncp.gov.br/app/editais/00879976000186/2026/34",
+   "mensagem": "🔔 *Nova oportunidade para você*\nCONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR (Medianeira/PR)\n\nFornecimento de solução tecnológica integrada para gestão pública, incluindo sistemas nativos de plataforma web, operacionalizados em ambiente de nuvem (Internet), com acesso remoto via navegador web, garantindo a centralização e eficiência das operações administrativas, contempl…\nValor estimado: R$ 147.699,92\nPropostas até: 21/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/00879976000186/2026/34"
+  },
+  {
    "id": "76208487000164-1-000285/2026",
    "orgao": "MUNICIPIO DE PALOTINA",
    "cidade": "Palotina",
@@ -2914,6 +3054,20 @@
    "ramo": "Saúde",
    "link": "https://pncp.gov.br/app/editais/76205806000188/2026/280",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nRegistro de Preços, pelo período de 12 (doze) meses, para eventual aquisição de produtos destinados ao tratamento de feridas, coberturas e curativos especiais para uso na Secretaria da Saúde.\nValor estimado: R$ 423.832,50\nPropostas até: 22/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/280"
+  },
+  {
+   "id": "77865632000142-1-000071/2026",
+   "orgao": "CAMARA MUNICIPAL DE CASCAVEL",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "objeto": "Contratação de empresa especializada em prestação de serviços de manutenção para os veículos que compõem a frota desta casa de leis, no sistema de registro de preços, pelo período de 12 (doze) meses.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 95938.8,
+   "encerra": "2026-12-22T09:00:00-03:00",
+   "publicado": "2026-12-04T11:35:06-03:00",
+   "ramo": "Serviços gerais",
+   "link": "https://pncp.gov.br/app/editais/77865632000142/2026/71",
+   "mensagem": "🔔 *Nova oportunidade para você*\nCAMARA MUNICIPAL DE CASCAVEL (Cascavel/PR)\n\nContratação de empresa especializada em prestação de serviços de manutenção para os veículos que compõem a frota desta casa de leis, no sistema de registro de preços, pelo período de 12 (doze) meses.\nValor estimado: R$ 95.938,80\nPropostas até: 22/12/2026 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/77865632000142/2026/71"
   },
   {
    "id": "76208867000107-1-000334/2026",
@@ -3306,6 +3460,20 @@
    "ramo": "Serviços gerais",
    "link": "https://pncp.gov.br/app/editais/76208867000107/2026/726",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CASCAVEL (Cascavel/PR)\n\n[Registro de Preços] para contratação de pessoa jurídica para prestação de serviços de confecção de vestimentas de segurança e uniformes em atendimento a Secretaria Municipal de Saúde.\nValor estimado: R$ 1.648.191,04\nPropostas até: 11/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208867000107/2026/726"
+  },
+  {
+   "id": "76208867000107-1-000727/2026",
+   "orgao": "MUNICIPIO DE CASCAVEL",
+   "cidade": "Cascavel",
+   "uf": "PR",
+   "objeto": "Aquisição de despolpadeira de frutas com acessórios, para o fomento de pequenas agroindústrias da Agricultura Familiar do Município de Cascavel",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 91728.67,
+   "encerra": "2027-01-13T09:00:00-03:00",
+   "publicado": "2026-12-04T13:10:46-03:00",
+   "ramo": "Agro e jardinagem",
+   "link": "https://pncp.gov.br/app/editais/76208867000107/2026/727",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CASCAVEL (Cascavel/PR)\n\nAquisição de despolpadeira de frutas com acessórios, para o fomento de pequenas agroindústrias da Agricultura Familiar do Município de Cascavel\nValor estimado: R$ 91.728,67\nPropostas até: 13/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208867000107/2026/727"
   },
   {
    "id": "76208867000107-1-000618/2026",

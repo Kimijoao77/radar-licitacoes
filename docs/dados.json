@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2026-12-11T23:34:36-03:00",
+ "gerado_em": "2026-12-12T22:16:18-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -37,9 +37,9 @@
   "chamadas": 44,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 2185,
+  "recebidos": 2190,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1970,
+  "fora_da_regiao": 1974,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
@@ -50,7 +50,7 @@
   "Serviços gerais": 28,
   "Veículos, peças e pneus": 19,
   "Móveis e equipamentos": 15,
-  "Alimentos": 12,
+  "Alimentos": 13,
   "Agro e jardinagem": 8,
   "Informática": 7,
   "Limpeza e higiene": 7,
@@ -3068,6 +3068,20 @@
    "ramo": "Veículos, peças e pneus",
    "link": "https://pncp.gov.br/app/editais/76208487000164/2026/376",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCONTRATAÇÃO DE AGÊNCIA DE PROPAGANDA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE PUBLICIDADE, COMPREENDENDO O CONJUNTO DE ATIVIDADES DE ESTUDO, PLANEJAMENTO, CONCEITUAÇÃO, CONCEPÇÃO, CRIAÇÃO, EXECUÇÃO INTERNA, INTERMEDIAÇÃO, SUPERVISÃO DA EXECUÇÃO EXTERNA E DISTRIBUIÇÃO DE PUBLICID…\nValor estimado: R$ 850.000,08\nPropostas até: 25/01/2027 às 08h30\nTipo: Concorrência - Presencial\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/376"
+  },
+  {
+   "id": "76205814000124-1-000033/2026",
+   "orgao": "MUNICIPIO DE MARECHAL CANDIDO RONDON",
+   "cidade": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "objeto": "Aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural",
+   "modalidade": "Credenciamento",
+   "valor": 3902289.5,
+   "encerra": "2027-02-10T14:00:00-03:00",
+   "publicado": "2026-02-09T08:54:09-03:00",
+   "ramo": "Alimentos",
+   "link": "https://pncp.gov.br/app/editais/76205814000124/2026/33",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MARECHAL CANDIDO RONDON (Marechal Cândido Rondon/PR)\n\nAquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural\nValor estimado: R$ 3.902.289,50\nPropostas até: 10/02/2027 às 14h00\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/76205814000124/2026/33"
   }
  ]
 }

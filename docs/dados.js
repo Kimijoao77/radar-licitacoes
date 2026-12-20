@@ -1,6 +1,6 @@
 window.DADOS = {
  "exemplo": false,
- "gerado_em": "2026-12-18T12:49:22-03:00",
+ "gerado_em": "2026-12-20T12:17:33-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -34,59 +34,31 @@ window.DADOS = {
   ]
  },
  "coleta": {
-  "chamadas": 31,
+  "chamadas": 32,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1527,
+  "recebidos": 1558,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1389,
+  "fora_da_regiao": 1419,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
  "por_ramo": {
-  "Construção e obras": 26,
+  "Construção e obras": 27,
   "Outros": 26,
-  "Serviços gerais": 22,
-  "Saúde": 18,
+  "Serviços gerais": 23,
+  "Saúde": 16,
   "Alimentos": 12,
   "Veículos, peças e pneus": 8,
   "Móveis e equipamentos": 8,
   "Agro e jardinagem": 6,
   "Limpeza e higiene": 4,
-  "Informática": 3,
+  "Informática": 4,
   "Uniformes e têxteis": 2,
   "Gráfica e eventos": 2,
   "Papelaria e escritório": 1
  },
  "itens": [
-  {
-   "id": "77877116000138-1-000001/2026",
-   "orgao": "MUNICIPIO DE TUPASSI",
-   "cidade": "Tupãssi",
-   "uf": "PR",
-   "objeto": "O presente chamamento público tem por objeto o credenciamento de pessoas FÍSICAS interessadas em prestar serviços de forma parcelada mediante contrato de Inexigibilidade de Licitação para a Secretaria de Saúde, que tenham habilitação para o exercício das funções previstas no edital, para atuação nas unidades de saúde, no âmbito da Atenção Primária à Saúde e no Pronto Atendimento, vinculados à Secretaria de Saúde de Tupãssi/PR, o que possibilitará, cumpridos os requisitos do edital, a celebração",
-   "modalidade": "Credenciamento",
-   "valor": 1845900.0,
-   "encerra": "2026-12-18T18:00:00-03:00",
-   "publicado": "2025-12-22T08:45:02-03:00",
-   "ramo": "Saúde",
-   "link": "https://pncp.gov.br/app/editais/77877116000138/2026/1",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TUPASSI (Tupãssi/PR)\n\nO presente chamamento público tem por objeto o credenciamento de pessoas FÍSICAS interessadas em prestar serviços de forma parcelada mediante contrato de Inexigibilidade de Licitação para a Secretaria de Saúde, que tenham habilitação para o exercício das funções previstas no edit…\nValor estimado: R$ 1.845.900,00\nPropostas até: 18/12/2026 às 18h00\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/77877116000138/2026/1"
-  },
-  {
-   "id": "77877116000138-1-000087/2025",
-   "orgao": "MUNICIPIO DE TUPASSI",
-   "cidade": "Tupãssi",
-   "uf": "PR",
-   "objeto": "O presente chamamento público tem por objeto o credenciamento de pessoas FÍSICAS interessadas em prestar serviços de forma parcelada mediante contrato de Inexigibilidade de Licitação para a Secretaria de Saúde, que tenham habilitação para o exercício das funções previstas no edital, para atuação nas unidades de saúde, no âmbito da Atenção Primária à Saúde e no Pronto Atendimento, vinculados à Secretaria de Saúde de Tupãssi/PR, o que possibilitará, cumpridos os requisitos do edital, a celebração de contrato de prestação de serviços.",
-   "modalidade": "Credenciamento",
-   "valor": 1845900.0,
-   "encerra": "2026-12-18T23:59:00-03:00",
-   "publicado": "2025-12-20T10:04:45-03:00",
-   "ramo": "Saúde",
-   "link": "https://pncp.gov.br/app/editais/77877116000138/2025/87",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TUPASSI (Tupãssi/PR)\n\nO presente chamamento público tem por objeto o credenciamento de pessoas FÍSICAS interessadas em prestar serviços de forma parcelada mediante contrato de Inexigibilidade de Licitação para a Secretaria de Saúde, que tenham habilitação para o exercício das funções previstas no edit…\nValor estimado: R$ 1.845.900,00\nPropostas até: 18/12/2026 às 23h59\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/77877116000138/2025/87"
-  },
   {
    "id": "78121902000173-1-000109/2026",
    "orgao": "MUNICIPIO DE BRAGANEY",
@@ -1026,6 +998,20 @@ window.DADOS = {
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CAMPO BONITO (Campo Bonito/PR)\n\nAQUISICAO DE 01  UM  DISTRIBUIDOR DE CALCARIO  CORRETIVOS  FERTILIZANTES E ORGANICOS E 01  UMA  PLANTADEIRA DE PLANTIO DIRETO DE 07  SETE  LINHAS  DESTINADOS A PATRULHA MECANIZADA DO MUNICIPIO DE CAMPO BONITO   PR  conforme Plano de Trabalho da Proposta Transferegov n  003213 202…\nValor estimado: R$ 229.879,15\nPropostas até: 08/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/80869621000145/2026/83"
   },
   {
+   "id": "76206481000158-1-000187/2026",
+   "orgao": "MUNICIPIO DE MEDIANEIRA",
+   "cidade": "Medianeira",
+   "uf": "PR",
+   "objeto": "Contratação de empresa especializada para disponibilização de licença de uso (SaaS) de sistema informatizado em ambiente web destinado à gestão, operacionalização, rastreabilidade e prestação de contas da concessão de auxílio para aquisição de materiais escolares e uniformes escolares aos alunos da Rede Municipal de Ensino de Medianeira/PR",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 174500.04,
+   "encerra": "2027-01-08T08:30:00-03:00",
+   "publicado": "2026-12-18T15:27:59-03:00",
+   "ramo": "Informática",
+   "link": "https://pncp.gov.br/app/editais/76206481000158/2026/187",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nContratação de empresa especializada para disponibilização de licença de uso (SaaS) de sistema informatizado em ambiente web destinado à gestão, operacionalização, rastreabilidade e prestação de contas da concessão de auxílio para aquisição de materiais escolares e uniformes esco…\nValor estimado: R$ 174.500,04\nPropostas até: 08/01/2027 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/187"
+  },
+  {
    "id": "76206465000165-1-000195/2026",
    "orgao": "MUNICIPIO DE MATELANDIA",
    "cidade": "Matelândia",
@@ -1038,6 +1024,20 @@ window.DADOS = {
    "ramo": "Serviços gerais",
    "link": "https://pncp.gov.br/app/editais/76206465000165/2026/195",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MATELANDIA (Matelândia/PR)\n\nREGISTRO DE PREÇOS PARA FUTURAS CONTRATAÇÕES DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE CHAVEIRO, INCLUINDO FORNECIMENTO DE MÃO DE OBRA E MATERIAL NECESSÁRIO, PARA MANUTENÇÃO DOS PRÉDIOS PÚBLICOS DO MUNICÍPIO DE MATELÂNDIA.\nValor estimado: R$ 62.573,75\nPropostas até: 11/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206465000165/2026/195"
+  },
+  {
+   "id": "78121936000168-1-000105/2026",
+   "orgao": "MUNICIPIO DE TRES BARRAS DO PARANA",
+   "cidade": "Três Barras do Paraná",
+   "uf": "PR",
+   "objeto": "CONTRATACAO DE INSTITUICAO FINANCEIRA PARA PRESTACAO DE SERVICOS DE COBRANCA DE TRIBUTOS E DEMAIS RECEITAS MUNICIPAIS POR BOLETOS REGISTRADOS  FICHAS DE COMPENSACAO   PAGAVEIS PELA REDE BANCARIA NACIONAL  INCLUINDO PROCESSAMENTO  LIQUIDACAO  REPASSE E PRESTACAO DE CONTAS ELETRONICA.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 45500.0,
+   "encerra": "2027-01-11T08:00:00-03:00",
+   "publicado": "2026-12-18T16:54:56-03:00",
+   "ramo": "Serviços gerais",
+   "link": "https://pncp.gov.br/app/editais/78121936000168/2026/105",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TRES BARRAS DO PARANA (Três Barras do Paraná/PR)\n\nCONTRATACAO DE INSTITUICAO FINANCEIRA PARA PRESTACAO DE SERVICOS DE COBRANCA DE TRIBUTOS E DEMAIS RECEITAS MUNICIPAIS POR BOLETOS REGISTRADOS  FICHAS DE COMPENSACAO   PAGAVEIS PELA REDE BANCARIA NACIONAL  INCLUINDO PROCESSAMENTO  LIQUIDACAO  REPASSE E PRESTACAO DE CONTAS ELETRONI…\nValor estimado: R$ 45.500,00\nPropostas até: 11/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121936000168/2026/105"
   },
   {
    "id": "76205814000124-1-000334/2026",
@@ -1738,6 +1738,20 @@ window.DADOS = {
    "ramo": "Gráfica e eventos",
    "link": "https://pncp.gov.br/app/editais/76208867000107/2026/755",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CASCAVEL (Cascavel/PR)\n\nREGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE IMPRESSÃO GRÁFICA DE MATERIAIS DIDÁTICO-PEDAGÓGICOS, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE CASCAVEL/PR.\nValor estimado: R$ 1.572.873,20\nPropostas até: 19/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208867000107/2026/755"
+  },
+  {
+   "id": "76878669000142-1-000092/2026",
+   "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+   "cidade": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "objeto": "Aquisição de tubos, conexões e demais materiais hidráulicos em PVC, PEAD, ferro fundido e aço inox, destinados à manutenção, ampliação e \noperação dos sistemas de abastecimento de água e esgotamento sanitário do Serviço Autônomo de Água e Esgoto - SAAE",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 497505.43,
+   "encerra": "2027-01-20T08:59:00-03:00",
+   "publicado": "2026-12-18T16:29:05-03:00",
+   "ramo": "Construção e obras",
+   "link": "https://pncp.gov.br/app/editais/76878669000142/2026/92",
+   "mensagem": "🔔 *Nova oportunidade para você*\nSERVICO AUTONOMO DE AGUA E ESGOTO (Marechal Cândido Rondon/PR)\n\nAquisição de tubos, conexões e demais materiais hidráulicos em PVC, PEAD, ferro fundido e aço inox, destinados à manutenção, ampliação e \noperação dos sistemas de abastecimento de água e esgotamento sanitário do Serviço Autônomo de Água e Esgoto - SAAE\nValor estimado: R$ 497.505,43\nPropostas até: 20/01/2027 às 08h59\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76878669000142/2026/92"
   },
   {
    "id": "95594776000193-1-000156/2026",

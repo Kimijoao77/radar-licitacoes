@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2026-12-21T16:09:42-03:00",
+ "gerado_em": "2026-12-22T13:55:56-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -34,143 +34,31 @@
   ]
  },
  "coleta": {
-  "chamadas": 30,
+  "chamadas": 29,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1500,
+  "recebidos": 1446,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1372,
+  "fora_da_regiao": 1318,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
  "por_ramo": {
   "Construção e obras": 26,
-  "Outros": 24,
-  "Serviços gerais": 21,
-  "Saúde": 13,
-  "Alimentos": 11,
-  "Veículos, peças e pneus": 8,
+  "Outros": 23,
+  "Serviços gerais": 19,
+  "Saúde": 12,
+  "Alimentos": 12,
+  "Veículos, peças e pneus": 9,
   "Móveis e equipamentos": 8,
   "Agro e jardinagem": 5,
-  "Informática": 4,
-  "Limpeza e higiene": 3,
+  "Limpeza e higiene": 4,
+  "Informática": 3,
+  "Gráfica e eventos": 3,
   "Uniformes e têxteis": 2,
-  "Gráfica e eventos": 2,
-  "Papelaria e escritório": 1
+  "Papelaria e escritório": 2
  },
  "itens": [
-  {
-   "id": "76205806000188-1-000277/2026",
-   "orgao": "MUNICIPIO DE TOLEDO",
-   "cidade": "Toledo",
-   "uf": "PR",
-   "objeto": "REGISTRO DE PREÇOS, pelo período de 12 (doze) meses, para eventual aquisição de equipamentos tecnológicos: computadores, notebooks e tablets, para o Município de Toledo-PR. Serão utilizados recursos do FNAS-Fundo Nacional de Assistência Social conforme regulamentam as Portarias MDS nº 1.043, 1.044 e 1.045/2024 e FEAS-Fundo Estadual de Assistência Social conforme Deliberação CEAS nº 59 de 01/09/2023.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 13508131.75,
-   "encerra": "2026-12-22T08:00:00-03:00",
-   "publicado": "2026-12-02T08:59:28-03:00",
-   "ramo": "Informática",
-   "link": "https://pncp.gov.br/app/editais/76205806000188/2026/277",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nREGISTRO DE PREÇOS, pelo período de 12 (doze) meses, para eventual aquisição de equipamentos tecnológicos: computadores, notebooks e tablets, para o Município de Toledo-PR. Serão utilizados recursos do FNAS-Fundo Nacional de Assistência Social conforme regulamentam as Portarias M…\nValor estimado: R$ 13.508.131,75\nPropostas até: 22/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/277"
-  },
-  {
-   "id": "76205806000188-1-000280/2026",
-   "orgao": "MUNICIPIO DE TOLEDO",
-   "cidade": "Toledo",
-   "uf": "PR",
-   "objeto": "Registro de Preços, pelo período de 12 (doze) meses, para eventual aquisição de produtos destinados ao tratamento de feridas, coberturas e curativos especiais para uso na Secretaria da Saúde.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 423832.5,
-   "encerra": "2026-12-22T08:00:00-03:00",
-   "publicado": "2026-12-03T08:37:58-03:00",
-   "ramo": "Saúde",
-   "link": "https://pncp.gov.br/app/editais/76205806000188/2026/280",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nRegistro de Preços, pelo período de 12 (doze) meses, para eventual aquisição de produtos destinados ao tratamento de feridas, coberturas e curativos especiais para uso na Secretaria da Saúde.\nValor estimado: R$ 423.832,50\nPropostas até: 22/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/280"
-  },
-  {
-   "id": "76206465000165-1-000187/2026",
-   "orgao": "MUNICIPIO DE MATELANDIA",
-   "cidade": "Matelândia",
-   "uf": "PR",
-   "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DESTINADOS À COMPOSIÇÃO DOS CARDÁPIOS DA ALIMENTAÇÃO ESCOLAR OFERECIDA AOS ALUNOS DA REDE MUNICIPAL DE ENSINO E DAS ENTIDADES FILANTRÓPICAS CONVENIADAS, DURANTE O ANO LETIVO DE 2027, EM ATENDIMENTO A SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 2468907.5,
-   "encerra": "2026-12-22T08:00:00-03:00",
-   "publicado": "2026-12-08T08:47:14-03:00",
-   "ramo": "Alimentos",
-   "link": "https://pncp.gov.br/app/editais/76206465000165/2026/187",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MATELANDIA (Matelândia/PR)\n\nREGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DESTINADOS À COMPOSIÇÃO DOS CARDÁPIOS DA ALIMENTAÇÃO ESCOLAR OFERECIDA AOS ALUNOS DA REDE MUNICIPAL DE ENSINO E DAS ENTIDADES FILANTRÓPICAS CONVENIADAS, DURANTE O ANO LETIVO DE 2027, EM ATENDIMENTO A SECR…\nValor estimado: R$ 2.468.907,50\nPropostas até: 22/12/2026 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206465000165/2026/187"
-  },
-  {
-   "id": "78121936000168-1-000104/2026",
-   "orgao": "MUNICIPIO DE TRES BARRAS DO PARANA",
-   "cidade": "Três Barras do Paraná",
-   "uf": "PR",
-   "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA CONSTRUCAO DE EDIFICACAO DE APOIO AO CAMPO DE FUTEBOL SUICO DO BAIRRO ALTO CAMPO  COM AREA DE 116 93 m   NA RUA VERENA DAL MAGRO  NO MUNICIPIO DE TRES BARRAS DO PARANA PR  CONFORME PROJETOS  MEMORIAL DESCRITIVO E PLANILHA ORCAMENTARIA",
-   "modalidade": "Concorrência - Eletrônica",
-   "valor": 372437.73,
-   "encerra": "2026-12-22T08:00:00-03:00",
-   "publicado": "2026-12-08T09:13:53-03:00",
-   "ramo": "Construção e obras",
-   "link": "https://pncp.gov.br/app/editais/78121936000168/2026/104",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TRES BARRAS DO PARANA (Três Barras do Paraná/PR)\n\nCONTRATACAO DE EMPRESA ESPECIALIZADA PARA CONSTRUCAO DE EDIFICACAO DE APOIO AO CAMPO DE FUTEBOL SUICO DO BAIRRO ALTO CAMPO  COM AREA DE 116 93 m   NA RUA VERENA DAL MAGRO  NO MUNICIPIO DE TRES BARRAS DO PARANA PR  CONFORME PROJETOS  MEMORIAL DESCRITIVO E PLANILHA ORCAMENTARIA\nValor estimado: R$ 372.437,73\nPropostas até: 22/12/2026 às 08h00\nTipo: Concorrência - Eletrônica\n\nEdital: https://pncp.gov.br/app/editais/78121936000168/2026/104"
-  },
-  {
-   "id": "95594800000194-1-000117/2026",
-   "orgao": "MUNICIPIO DE ANAHY",
-   "cidade": "Anahy",
-   "uf": "PR",
-   "objeto": "Contratação de serviços de empresa jornalística, de circulação diária, de ampla abrangência no estado do Paraná, para a divulgação dos atos oficiais do Município de Anahy-PR.",
-   "modalidade": "Dispensa",
-   "valor": 45600.0,
-   "encerra": "2026-12-22T08:00:00-03:00",
-   "publicado": "2026-12-16T11:24:39-03:00",
-   "ramo": "Outros",
-   "link": "https://pncp.gov.br/app/editais/95594800000194/2026/117",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE ANAHY (Anahy/PR)\n\nContratação de serviços de empresa jornalística, de circulação diária, de ampla abrangência no estado do Paraná, para a divulgação dos atos oficiais do Município de Anahy-PR.\nValor estimado: R$ 45.600,00\nPropostas até: 22/12/2026 às 08h00\nTipo: Dispensa\n\nEdital: https://pncp.gov.br/app/editais/95594800000194/2026/117"
-  },
-  {
-   "id": "80881931000185-1-000092/2026",
-   "orgao": "MUNICIPIO DE IBEMA",
-   "cidade": "Ibema",
-   "uf": "PR",
-   "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS DE CERCAMENTO E SINALIZAÇÃO NO ENTORNO DE ÁREA DE PRESERVAÇÃO PERMANENTE (APP), LOCALIZADA EM TERRENO DE DOMÍNIO PÚBLICO MUNICIPAL.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 57865.8,
-   "encerra": "2026-12-22T08:30:00-03:00",
-   "publicado": "2026-12-09T14:52:37-03:00",
-   "ramo": "Outros",
-   "link": "https://pncp.gov.br/app/editais/80881931000185/2026/92",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE IBEMA (Ibema/PR)\n\nCONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SERVIÇOS DE CERCAMENTO E SINALIZAÇÃO NO ENTORNO DE ÁREA DE PRESERVAÇÃO PERMANENTE (APP), LOCALIZADA EM TERRENO DE DOMÍNIO PÚBLICO MUNICIPAL.\nValor estimado: R$ 57.865,80\nPropostas até: 22/12/2026 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/80881931000185/2026/92"
-  },
-  {
-   "id": "77865632000142-1-000072/2026",
-   "orgao": "CAMARA MUNICIPAL DE CASCAVEL",
-   "cidade": "Cascavel",
-   "uf": "PR",
-   "objeto": "Contratação de empresa especializada em prestação de serviços de manutenção para os veículos que compõem a frota desta casa de leis, no sistema de registro de preços, pelo período de 12 (doze) meses.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 95938.8,
-   "encerra": "2026-12-22T08:59:00-03:00",
-   "publicado": "2026-12-07T07:34:03-03:00",
-   "ramo": "Serviços gerais",
-   "link": "https://pncp.gov.br/app/editais/77865632000142/2026/72",
-   "mensagem": "🔔 *Nova oportunidade para você*\nCAMARA MUNICIPAL DE CASCAVEL (Cascavel/PR)\n\nContratação de empresa especializada em prestação de serviços de manutenção para os veículos que compõem a frota desta casa de leis, no sistema de registro de preços, pelo período de 12 (doze) meses.\nValor estimado: R$ 95.938,80\nPropostas até: 22/12/2026 às 08h59\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/77865632000142/2026/72"
-  },
-  {
-   "id": "77865632000142-1-000071/2026",
-   "orgao": "CAMARA MUNICIPAL DE CASCAVEL",
-   "cidade": "Cascavel",
-   "uf": "PR",
-   "objeto": "Contratação de empresa especializada em prestação de serviços de manutenção para os veículos que compõem a frota desta casa de leis, no sistema de registro de preços, pelo período de 12 (doze) meses.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 95938.8,
-   "encerra": "2026-12-22T09:00:00-03:00",
-   "publicado": "2026-12-04T11:35:06-03:00",
-   "ramo": "Serviços gerais",
-   "link": "https://pncp.gov.br/app/editais/77865632000142/2026/71",
-   "mensagem": "🔔 *Nova oportunidade para você*\nCAMARA MUNICIPAL DE CASCAVEL (Cascavel/PR)\n\nContratação de empresa especializada em prestação de serviços de manutenção para os veículos que compõem a frota desta casa de leis, no sistema de registro de preços, pelo período de 12 (doze) meses.\nValor estimado: R$ 95.938,80\nPropostas até: 22/12/2026 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/77865632000142/2026/71"
-  },
   {
    "id": "80869621000145-1-000077/2026",
    "orgao": "MUNICIPIO DE CAMPO BONITO",
@@ -802,6 +690,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nCONSORCIO INTERMUNICIPAL DE SAUDE COSTA OESTE DO PARANA (Toledo/PR)\n\nRegistro de preços para eventual aquisição de materiais hospitalares (lençol descartável, água para injetáveis, punch dermatológico de 5 mm e de 6 mm e termo-higrômetro digital), destinados ao atendimento das demandas dos setores do CISCOPAR, com entregas parceladas conforme a ne…\nValor estimado: R$ 19.560,00\nPropostas até: 07/01/2027 às 08h59\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/73449977000164/2026/69"
   },
   {
+   "id": "76206481000158-1-000189/2026",
+   "orgao": "MUNICIPIO DE MEDIANEIRA",
+   "cidade": "Medianeira",
+   "uf": "PR",
+   "objeto": "Aquisição de gêneros alimentícios para atendimento da Alimentação Escolar da Rede Municipal de Ensino e entidades filantrópicas conveniadas ao Município de Medianeira/PR - 2027",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 5731885.0,
+   "encerra": "2027-01-07T13:30:00-03:00",
+   "publicado": "2026-12-21T16:33:01-03:00",
+   "ramo": "Alimentos",
+   "link": "https://pncp.gov.br/app/editais/76206481000158/2026/189",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nAquisição de gêneros alimentícios para atendimento da Alimentação Escolar da Rede Municipal de Ensino e entidades filantrópicas conveniadas ao Município de Medianeira/PR - 2027\nValor estimado: R$ 5.731.885,00\nPropostas até: 07/01/2027 às 13h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/189"
+  },
+  {
    "id": "80869621000145-1-000083/2026",
    "orgao": "MUNICIPIO DE CAMPO BONITO",
    "cidade": "Campo Bonito",
@@ -870,6 +772,20 @@
    "ramo": "Serviços gerais",
    "link": "https://pncp.gov.br/app/editais/78121936000168/2026/105",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TRES BARRAS DO PARANA (Três Barras do Paraná/PR)\n\nCONTRATACAO DE INSTITUICAO FINANCEIRA PARA PRESTACAO DE SERVICOS DE COBRANCA DE TRIBUTOS E DEMAIS RECEITAS MUNICIPAIS POR BOLETOS REGISTRADOS  FICHAS DE COMPENSACAO   PAGAVEIS PELA REDE BANCARIA NACIONAL  INCLUINDO PROCESSAMENTO  LIQUIDACAO  REPASSE E PRESTACAO DE CONTAS ELETRONI…\nValor estimado: R$ 45.500,00\nPropostas até: 11/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121936000168/2026/105"
+  },
+  {
+   "id": "76205806000188-1-000293/2026",
+   "orgao": "MUNICIPIO DE TOLEDO",
+   "cidade": "Toledo",
+   "uf": "PR",
+   "objeto": "Registro de Preços, pelo período de 12 (doze) meses, para eventual aquisição de materiais elétricos, visando atender à demanda de diversas Secretarias Municipais, Fundo Municipal de Trânsito e do FUNREBOM. Serão utilizados recursos do FNAS-Fundo Nacional de Assistência Social conforme regulamentam as Portarias MDS nº 1.043, 1.044 e 1.045/2024 e FEAS-Fundo Estadual de Assistência Social conforme Deliberação CEAS nº 59 de 01/09/2023.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 3920312.93,
+   "encerra": "2027-01-11T08:00:00-03:00",
+   "publicado": "2026-12-22T08:32:18-03:00",
+   "ramo": "Construção e obras",
+   "link": "https://pncp.gov.br/app/editais/76205806000188/2026/293",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nRegistro de Preços, pelo período de 12 (doze) meses, para eventual aquisição de materiais elétricos, visando atender à demanda de diversas Secretarias Municipais, Fundo Municipal de Trânsito e do FUNREBOM. Serão utilizados recursos do FNAS-Fundo Nacional de Assistência Social con…\nValor estimado: R$ 3.920.312,93\nPropostas até: 11/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/293"
   },
   {
    "id": "76205814000124-1-000334/2026",
@@ -1166,6 +1082,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nCAMARA MUNICIPAL DE CASCAVEL (Cascavel/PR)\n\nAquisição de passagens aéreas para voos domésticos em todo o país, e ainda, de passagens rodoviárias, com o objetivo de atender as necessidades dos Servidores e Vereadores da Câmara Municipal de Cascavel/PR, no sistema de registro de preços por  12 (doze) meses,\nValor estimado: R$ 45.000,00\nPropostas até: 12/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/77865632000142/2026/75"
   },
   {
+   "id": "76208826000102-1-000241/2026",
+   "orgao": "MUNICIPIO DE CORBELIA",
+   "cidade": "Corbélia",
+   "uf": "PR",
+   "objeto": "Constitui objeto do presente processo o registro de preços para futura e eventual aquisição, por item, de materiais escolares, destinados a complementar os quantitativos já disponíveis para a composição de kits escolares a serem distribuídos aos alunos matriculados nas turmas do Infantil 4 ao 5º ano do Ensino Fundamental da Rede Municipal de Ensino de Município de Corbélia/PR.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 127677.25,
+   "encerra": "2027-01-13T07:59:00-03:00",
+   "publicado": "2026-12-22T11:44:01-03:00",
+   "ramo": "Outros",
+   "link": "https://pncp.gov.br/app/editais/76208826000102/2026/241",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CORBELIA (Corbélia/PR)\n\nConstitui objeto do presente processo o registro de preços para futura e eventual aquisição, por item, de materiais escolares, destinados a complementar os quantitativos já disponíveis para a composição de kits escolares a serem distribuídos aos alunos matriculados nas turmas do …\nValor estimado: R$ 127.677,25\nPropostas até: 13/01/2027 às 07h59\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208826000102/2026/241"
+  },
+  {
    "id": "76205814000124-1-000338/2026",
    "orgao": "MUNICIPIO DE MARECHAL CANDIDO RONDON",
    "cidade": "Marechal Cândido Rondon",
@@ -1390,6 +1320,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nCAMARA MUNICIPAL DE CASCAVEL (Cascavel/PR)\n\nContratação de empresa especializada para prestação de Serviço Telefônico Fixo Comutado – STFC, com fornecimento de 01 (um) feixe digital E1 com 30 (trinta) canais simultâneos e habilitação de Discagem Direta a Ramal – DDR para o bloco de 100 (cem) números atualmente utilizados p…\nValor estimado: R$ 6.233,16\nPropostas até: 14/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/77865632000142/2026/77"
   },
   {
+   "id": "95594800000194-1-000120/2026",
+   "orgao": "MUNICIPIO DE ANAHY",
+   "cidade": "Anahy",
+   "uf": "PR",
+   "objeto": "Aquisição de materiais de limpeza, higiene, conservação e produtos correlatos, destinados ao atendimento das necessidades dos diversos departamentos, secretarias e unidades administrativas do Município de Anahy-PR, conforme especificações e quantitativos contidos no Anexo I.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 586861.8,
+   "encerra": "2027-01-15T08:00:00-03:00",
+   "publicado": "2026-12-22T10:36:06-03:00",
+   "ramo": "Limpeza e higiene",
+   "link": "https://pncp.gov.br/app/editais/95594800000194/2026/120",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE ANAHY (Anahy/PR)\n\nAquisição de materiais de limpeza, higiene, conservação e produtos correlatos, destinados ao atendimento das necessidades dos diversos departamentos, secretarias e unidades administrativas do Município de Anahy-PR, conforme especificações e quantitativos contidos no Anexo I.\nValor estimado: R$ 586.861,80\nPropostas até: 15/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/95594800000194/2026/120"
+  },
+  {
    "id": "76208867000107-1-000694/2026",
    "orgao": "MUNICIPIO DE CASCAVEL",
    "cidade": "Cascavel",
@@ -1444,6 +1388,20 @@
    "ramo": "Móveis e equipamentos",
    "link": "https://pncp.gov.br/app/editais/76208867000107/2026/747",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CASCAVEL (Cascavel/PR)\n\nREGISTRO DE PREÇOS PARA AQUISIÇÃO DE EQUIPAMENTOS ERGONOMICOS E MOBILIARIOS PARA ATENDER AS DEMANDAS DAS UNIDADES ADMINISTRATIVAS MUNICIPAIS.\nValor estimado: R$ 2.932.704,74\nPropostas até: 15/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208867000107/2026/747"
+  },
+  {
+   "id": "76208826000102-1-000240/2026",
+   "orgao": "MUNICIPIO DE CORBELIA",
+   "cidade": "Corbélia",
+   "uf": "PR",
+   "objeto": "Constitui objeto do presente processo o registro de preços para futura e eventual aquisição de suprimentos de impressão, compreendendo toners, cartuchos de tinta, refis de tinta, fotocondutores, cilindros e fitas para impressoras, destinados ao atendimento das demandas das Secretarias e Departamentos do Município de Corbélia/PR.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 78615.45,
+   "encerra": "2027-01-18T07:59:00-03:00",
+   "publicado": "2026-12-22T10:16:02-03:00",
+   "ramo": "Papelaria e escritório",
+   "link": "https://pncp.gov.br/app/editais/76208826000102/2026/240",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CORBELIA (Corbélia/PR)\n\nConstitui objeto do presente processo o registro de preços para futura e eventual aquisição de suprimentos de impressão, compreendendo toners, cartuchos de tinta, refis de tinta, fotocondutores, cilindros e fitas para impressoras, destinados ao atendimento das demandas das Secret…\nValor estimado: R$ 78.615,45\nPropostas até: 18/01/2027 às 07h59\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208826000102/2026/240"
   },
   {
    "id": "76208867000107-1-000729/2026",
@@ -1572,6 +1530,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CASCAVEL (Cascavel/PR)\n\nREGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE IMPRESSÃO GRÁFICA DE MATERIAIS DIDÁTICO-PEDAGÓGICOS, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE CASCAVEL/PR.\nValor estimado: R$ 1.572.873,20\nPropostas até: 19/01/2027 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208867000107/2026/755"
   },
   {
+   "id": "76205806000188-1-000292/2026",
+   "orgao": "MUNICIPIO DE TOLEDO",
+   "cidade": "Toledo",
+   "uf": "PR",
+   "objeto": "Chamada Pública é a Aquisição de gêneros alimentícios da Agricultura Familiar, pelo Programa Nacional de Alimentação Escolar - PNAE, através do processo de Chamada Pública, para o fornecimento de alimentação escolar aos estudantes das Escolas e CMEI´s da Rede Municipal de Ensino e entidades filantrópicas atendidas com alimentação escolar, de forma direta em cada Unidade Escolar ou pela Unidade Central de Produção de Alimentos (Cozinha Social), durante o ano de 2027",
+   "modalidade": "Credenciamento",
+   "valor": 6283321.8,
+   "encerra": "2027-01-20T08:00:00-03:00",
+   "publicado": "2026-12-22T08:09:24-03:00",
+   "ramo": "Alimentos",
+   "link": "https://pncp.gov.br/app/editais/76205806000188/2026/292",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nChamada Pública é a Aquisição de gêneros alimentícios da Agricultura Familiar, pelo Programa Nacional de Alimentação Escolar - PNAE, através do processo de Chamada Pública, para o fornecimento de alimentação escolar aos estudantes das Escolas e CMEI´s da Rede Municipal de Ensino …\nValor estimado: R$ 6.283.321,80\nPropostas até: 20/01/2027 às 08h00\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/292"
+  },
+  {
    "id": "76878669000142-1-000092/2026",
    "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
    "cidade": "Marechal Cândido Rondon",
@@ -1698,6 +1670,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCONTRATAÇÃO DE AGÊNCIA DE PROPAGANDA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE PUBLICIDADE, COMPREENDENDO O CONJUNTO DE ATIVIDADES DE ESTUDO, PLANEJAMENTO, CONCEITUAÇÃO, CONCEPÇÃO, CRIAÇÃO, EXECUÇÃO INTERNA, INTERMEDIAÇÃO, SUPERVISÃO DA EXECUÇÃO EXTERNA E DISTRIBUIÇÃO DE PUBLICID…\nValor estimado: R$ 850.000,08\nPropostas até: 25/01/2027 às 08h30\nTipo: Concorrência - Presencial\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/376"
   },
   {
+   "id": "78121902000173-1-000111/2026",
+   "orgao": "MUNICIPIO DE BRAGANEY",
+   "cidade": "Braganey",
+   "uf": "PR",
+   "objeto": "Registro de preços para futura e eventual contratação de empresa especializada em serviços de tapeçaria/estofaria, em regime de serviços globais (materiais + peças + mão de obra), para conserto/reparo de assentos dos veículos da frota municipal (carros leves, caminhões, máquinas pesadas, micro-ônibus, ônibus e vans), incluindo instalação de forro lateral e de teto, instalação de carpete automotivo em assoalho e confecção de capas de proteção para bancos, bem como reforma de assentos e encostos de cadeiras, para atender às necessidades de todas as Secretarias do Município de Braganey – PR.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 653957.6,
+   "encerra": "2027-01-25T08:30:00-03:00",
+   "publicado": "2026-12-22T07:52:46-03:00",
+   "ramo": "Veículos, peças e pneus",
+   "link": "https://pncp.gov.br/app/editais/78121902000173/2026/111",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE BRAGANEY (Braganey/PR)\n\nRegistro de preços para futura e eventual contratação de empresa especializada em serviços de tapeçaria/estofaria, em regime de serviços globais (materiais + peças + mão de obra), para conserto/reparo de assentos dos veículos da frota municipal (carros leves, caminhões, máquinas …\nValor estimado: R$ 653.957,60\nPropostas até: 25/01/2027 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121902000173/2026/111"
+  },
+  {
    "id": "76208842000103-1-000156/2026",
    "orgao": "MUNICIPIO DE CATANDUVAS",
    "cidade": "Catanduvas",
@@ -1724,6 +1710,20 @@
    "ramo": "Construção e obras",
    "link": "https://pncp.gov.br/app/editais/76208842000103/2027/1",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE CATANDUVAS (Catanduvas/PR)\n\nCONTRATAÇÃO DE EMPRESA (CONSTRUTORA) PARA EXECUÇÃO DA REFORMA E AMPLIAÇÃO DA UNIDADE BÁSICA DE SAÚDE DO BAIRRO ALTO ALEGRE, NO MUNICÍPIO DE CATANDUVAS/PR, COM RECURSOS DO INCENTIVO FINANCEIRO DE INVESTIMENTO DA SECRETARIA DE ESTADO DA SAÚDE DO PARANÁ – SESA, NA MODALIDADE FUNDO A…\nValor estimado: R$ 526.733,72\nPropostas até: 25/01/2027 às 09h00\nTipo: Concorrência - Eletrônica\n\nEdital: https://pncp.gov.br/app/editais/76208842000103/2027/1"
+  },
+  {
+   "id": "78121902000173-1-000112/2026",
+   "orgao": "MUNICIPIO DE BRAGANEY",
+   "cidade": "Braganey",
+   "uf": "PR",
+   "objeto": "Registro de Preços para a aquisição de materiais gráficos e publicitários para atendimento das diversas Secretarias do Município de Braganey-PR",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 489201.2,
+   "encerra": "2027-01-27T08:30:00-03:00",
+   "publicado": "2026-12-22T09:56:59-03:00",
+   "ramo": "Gráfica e eventos",
+   "link": "https://pncp.gov.br/app/editais/78121902000173/2026/112",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE BRAGANEY (Braganey/PR)\n\nRegistro de Preços para a aquisição de materiais gráficos e publicitários para atendimento das diversas Secretarias do Município de Braganey-PR\nValor estimado: R$ 489.201,20\nPropostas até: 27/01/2027 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/78121902000173/2026/112"
   },
   {
    "id": "78121985000109-1-000138/2026",

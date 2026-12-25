@@ -1,6 +1,6 @@
 window.DADOS = {
  "exemplo": false,
- "gerado_em": "2026-12-24T13:36:19-03:00",
+ "gerado_em": "2026-12-25T13:39:18-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -37,14 +37,14 @@ window.DADOS = {
   "chamadas": 29,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1432,
+  "recebidos": 1439,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1305,
+  "fora_da_regiao": 1311,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
  "por_ramo": {
-  "Construção e obras": 25,
+  "Construção e obras": 26,
   "Outros": 21,
   "Serviços gerais": 19,
   "Saúde": 14,
@@ -1486,6 +1486,20 @@ window.DADOS = {
    "ramo": "Alimentos",
    "link": "https://pncp.gov.br/app/editais/76205806000188/2026/292",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nChamada Pública é a Aquisição de gêneros alimentícios da Agricultura Familiar, pelo Programa Nacional de Alimentação Escolar - PNAE, através do processo de Chamada Pública, para o fornecimento de alimentação escolar aos estudantes das Escolas e CMEI´s da Rede Municipal de Ensino …\nValor estimado: R$ 6.283.321,80\nPropostas até: 20/01/2027 às 08h00\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/292"
+  },
+  {
+   "id": "76208487000164-1-000423/2026",
+   "orgao": "MUNICIPIO DE PALOTINA",
+   "cidade": "Palotina",
+   "uf": "PR",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE RUA COBERTA, COM ÁREA DE 1.753,84 M², NA RUA ALDIR PEDRON, TRECHO ENTRE A RUA VEREADOR ANTÔNIO POZZAN E A AVENIDA PRESIDENTE KENNEDY, CENTRO, MUNICÍPIO DE PALOTINA/PR, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, MEMORIAL DESCRITIVO, PROJETOS, PLANILHA ORÇAMENTÁRIA E CRONOGRAMA FÍSICO-FINANCEIRO, A PEDIDO DA SECRETARIA MUNICIPAL DE TRANSPORTES E OBRAS PÚBLICAS",
+   "modalidade": "Concorrência - Eletrônica",
+   "valor": 52364263.12,
+   "encerra": "2027-01-20T08:30:00-03:00",
+   "publicado": "2026-12-24T11:35:07-03:00",
+   "ramo": "Construção e obras",
+   "link": "https://pncp.gov.br/app/editais/76208487000164/2026/423",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE RUA COBERTA, COM ÁREA DE 1.753,84 M², NA RUA ALDIR PEDRON, TRECHO ENTRE A RUA VEREADOR ANTÔNIO POZZAN E A AVENIDA PRESIDENTE KENNEDY, CENTRO, MUNICÍPIO DE PALOTINA/PR, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTAB…\nValor estimado: R$ 52.364.263,12\nPropostas até: 20/01/2027 às 08h30\nTipo: Concorrência - Eletrônica\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/423"
   },
   {
    "id": "76878669000142-1-000092/2026",

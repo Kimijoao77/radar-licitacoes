@@ -1,6 +1,6 @@
 window.DADOS = {
  "exemplo": false,
- "gerado_em": "2026-12-25T13:39:18-03:00",
+ "gerado_em": "2026-12-27T13:19:56-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -37,9 +37,9 @@ window.DADOS = {
   "chamadas": 29,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1439,
+  "recebidos": 1446,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1311,
+  "fora_da_regiao": 1318,
   "prazo_encerrado": 0,
   "repetidos": 0
  },

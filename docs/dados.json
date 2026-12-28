@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2026-12-27T13:19:56-03:00",
+ "gerado_em": "2026-12-28T17:08:00-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -34,12 +34,12 @@
   ]
  },
  "coleta": {
-  "chamadas": 29,
+  "chamadas": 28,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1446,
+  "recebidos": 1397,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1318,
+  "fora_da_regiao": 1269,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
@@ -53,26 +53,12 @@
   "Veículos, peças e pneus": 8,
   "Agro e jardinagem": 5,
   "Limpeza e higiene": 4,
+  "Gráfica e eventos": 4,
   "Informática": 3,
-  "Gráfica e eventos": 3,
-  "Papelaria e escritório": 2,
-  "Uniformes e têxteis": 1
+  "Uniformes e têxteis": 1,
+  "Papelaria e escritório": 1
  },
  "itens": [
-  {
-   "id": "80882095000153-1-000119/2026",
-   "orgao": "MUNICIPIO DE SANTA TEREZA DO OESTE",
-   "cidade": "Santa Tereza do Oeste",
-   "uf": "PR",
-   "objeto": "Registro de Preços visando à aquisição de materiais de expediente.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 1736366.0,
-   "encerra": "2026-12-28T09:00:00-03:00",
-   "publicado": "2026-12-07T12:26:06-03:00",
-   "ramo": "Papelaria e escritório",
-   "link": "https://pncp.gov.br/app/editais/80882095000153/2026/119",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE SANTA TEREZA DO OESTE (Santa Tereza do Oeste/PR)\n\nRegistro de Preços visando à aquisição de materiais de expediente.\nValor estimado: R$ 1.736.366,00\nPropostas até: 28/12/2026 às 09h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/80882095000153/2026/119"
-  },
   {
    "id": "76208867000107-1-000334/2026",
    "orgao": "MUNICIPIO DE CASCAVEL",
@@ -1236,6 +1222,20 @@
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE ANAHY (Anahy/PR)\n\nAquisição de materiais de limpeza, higiene, conservação e produtos correlatos, destinados ao atendimento das necessidades dos diversos departamentos, secretarias e unidades administrativas do Município de Anahy-PR, conforme especificações e quantitativos contidos no Anexo I.\nValor estimado: R$ 586.861,80\nPropostas até: 15/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/95594800000194/2026/120"
   },
   {
+   "id": "76205806000188-1-000297/2026",
+   "orgao": "MUNICIPIO DE TOLEDO",
+   "cidade": "Toledo",
+   "uf": "PR",
+   "objeto": "Registro de preços, pelo período de 12 (doze) meses, para eventual aquisição de carimbos, materiais gráficos e itens de comunicação visual.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 298854.51,
+   "encerra": "2027-01-15T08:00:00-03:00",
+   "publicado": "2026-12-28T08:18:39-03:00",
+   "ramo": "Gráfica e eventos",
+   "link": "https://pncp.gov.br/app/editais/76205806000188/2026/297",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE TOLEDO (Toledo/PR)\n\nRegistro de preços, pelo período de 12 (doze) meses, para eventual aquisição de carimbos, materiais gráficos e itens de comunicação visual.\nValor estimado: R$ 298.854,51\nPropostas até: 15/01/2027 às 08h00\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76205806000188/2026/297"
+  },
+  {
    "id": "76208867000107-1-000694/2026",
    "orgao": "MUNICIPIO DE CASCAVEL",
    "cidade": "Cascavel",
@@ -1494,12 +1494,12 @@
    "uf": "PR",
    "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE RUA COBERTA, COM ÁREA DE 1.753,84 M², NA RUA ALDIR PEDRON, TRECHO ENTRE A RUA VEREADOR ANTÔNIO POZZAN E A AVENIDA PRESIDENTE KENNEDY, CENTRO, MUNICÍPIO DE PALOTINA/PR, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, MEMORIAL DESCRITIVO, PROJETOS, PLANILHA ORÇAMENTÁRIA E CRONOGRAMA FÍSICO-FINANCEIRO, A PEDIDO DA SECRETARIA MUNICIPAL DE TRANSPORTES E OBRAS PÚBLICAS",
    "modalidade": "Concorrência - Eletrônica",
-   "valor": 52364263.12,
+   "valor": 57115280.19,
    "encerra": "2027-01-20T08:30:00-03:00",
    "publicado": "2026-12-24T11:35:07-03:00",
    "ramo": "Construção e obras",
    "link": "https://pncp.gov.br/app/editais/76208487000164/2026/423",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE RUA COBERTA, COM ÁREA DE 1.753,84 M², NA RUA ALDIR PEDRON, TRECHO ENTRE A RUA VEREADOR ANTÔNIO POZZAN E A AVENIDA PRESIDENTE KENNEDY, CENTRO, MUNICÍPIO DE PALOTINA/PR, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTAB…\nValor estimado: R$ 52.364.263,12\nPropostas até: 20/01/2027 às 08h30\nTipo: Concorrência - Eletrônica\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/423"
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE RUA COBERTA, COM ÁREA DE 1.753,84 M², NA RUA ALDIR PEDRON, TRECHO ENTRE A RUA VEREADOR ANTÔNIO POZZAN E A AVENIDA PRESIDENTE KENNEDY, CENTRO, MUNICÍPIO DE PALOTINA/PR, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTAB…\nValor estimado: R$ 57.115.280,19\nPropostas até: 20/01/2027 às 08h30\nTipo: Concorrência - Eletrônica\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/423"
   },
   {
    "id": "76878669000142-1-000092/2026",

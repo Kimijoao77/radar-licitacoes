@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2026-12-29T14:22:44-03:00",
+ "gerado_em": "2026-12-30T14:06:33-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -37,9 +37,9 @@
   "chamadas": 28,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1391,
+  "recebidos": 1395,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1261,
+  "fora_da_regiao": 1266,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
@@ -47,46 +47,18 @@
   "Construção e obras": 26,
   "Outros": 21,
   "Serviços gerais": 20,
-  "Saúde": 13,
-  "Alimentos": 13,
+  "Alimentos": 14,
+  "Saúde": 12,
   "Móveis e equipamentos": 11,
   "Veículos, peças e pneus": 8,
   "Agro e jardinagem": 5,
   "Limpeza e higiene": 4,
   "Gráfica e eventos": 4,
-  "Informática": 3,
+  "Informática": 2,
   "Uniformes e têxteis": 1,
   "Papelaria e escritório": 1
  },
  "itens": [
-  {
-   "id": "76206481000158-1-000184/2026",
-   "orgao": "MUNICIPIO DE MEDIANEIRA",
-   "cidade": "Medianeira",
-   "uf": "PR",
-   "objeto": "REGISTRO DE PREÇOS para aquisição de equipamentos de sonorização profissional, iluminação cênica e materiais de informática para o Departamento de Cultura",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 119382.18,
-   "encerra": "2026-12-30T07:30:00-03:00",
-   "publicado": "2026-12-15T15:49:54-03:00",
-   "ramo": "Informática",
-   "link": "https://pncp.gov.br/app/editais/76206481000158/2026/184",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nREGISTRO DE PREÇOS para aquisição de equipamentos de sonorização profissional, iluminação cênica e materiais de informática para o Departamento de Cultura\nValor estimado: R$ 119.382,18\nPropostas até: 30/12/2026 às 07h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/184"
-  },
-  {
-   "id": "76206481000158-1-000185/2026",
-   "orgao": "MUNICIPIO DE MEDIANEIRA",
-   "cidade": "Medianeira",
-   "uf": "PR",
-   "objeto": "Aquisição de materiais e equipamentos para atendimento das demandas da Secretaria Municipal de Saúde, contemplando emendas parlamentares de vereadores, a Resolução SESA nº 1.364/2025 e demais necessidades correlatas dos serviços de saúde.",
-   "modalidade": "Pregão - Eletrônico",
-   "valor": 325252.67,
-   "encerra": "2026-12-30T09:30:00-03:00",
-   "publicado": "2026-12-15T17:16:38-03:00",
-   "ramo": "Saúde",
-   "link": "https://pncp.gov.br/app/editais/76206481000158/2026/185",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nAquisição de materiais e equipamentos para atendimento das demandas da Secretaria Municipal de Saúde, contemplando emendas parlamentares de vereadores, a Resolução SESA nº 1.364/2025 e demais necessidades correlatas dos serviços de saúde.\nValor estimado: R$ 325.252,67\nPropostas até: 30/12/2026 às 09h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/185"
-  },
   {
    "id": "76208479000118-1-000017/2026",
    "orgao": "MUNICIPIO DE ASSIS CHATEAUBRIAND",
@@ -1248,6 +1220,20 @@
    "ramo": "Móveis e equipamentos",
    "link": "https://pncp.gov.br/app/editais/76208487000164/2026/425",
    "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE PALOTINA (Palotina/PR)\n\nCONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO, POR ITENS, DE EQUIPAMENTOS DE RESGATE, PROTEÇÃO QUÍMICA, ILUMINAÇÃO OPERACIONAL, CONTROLE DE HEMORRAGIA, EQUIPAMENTOS TÁTICOS E DE VISÃO NOTURNA, DESTINADOS AO APOIO ÀS AÇÕES DE SEGURANÇA PÚBLICA E RESPOSTA A EMERGÊNCIAS NO MUNICÍPIO DE PALO…\nValor estimado: R$ 89.184,00\nPropostas até: 15/01/2027 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76208487000164/2026/425"
+  },
+  {
+   "id": "76206481000158-1-000191/2026",
+   "orgao": "MUNICIPIO DE MEDIANEIRA",
+   "cidade": "Medianeira",
+   "uf": "PR",
+   "objeto": "REGISTRO DE PREÇOS para eventual e futura AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS E MATERIAIS DE COPA E COZINHA, de primeira qualidade, destinados a atender às demandas das diversas Secretarias do Município de Medianeira/PR.",
+   "modalidade": "Pregão - Eletrônico",
+   "valor": 1268596.89,
+   "encerra": "2027-01-15T08:30:00-03:00",
+   "publicado": "2026-12-29T14:26:23-03:00",
+   "ramo": "Alimentos",
+   "link": "https://pncp.gov.br/app/editais/76206481000158/2026/191",
+   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE MEDIANEIRA (Medianeira/PR)\n\nREGISTRO DE PREÇOS para eventual e futura AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS E MATERIAIS DE COPA E COZINHA, de primeira qualidade, destinados a atender às demandas das diversas Secretarias do Município de Medianeira/PR.\nValor estimado: R$ 1.268.596,89\nPropostas até: 15/01/2027 às 08h30\nTipo: Pregão - Eletrônico\n\nEdital: https://pncp.gov.br/app/editais/76206481000158/2026/191"
   },
   {
    "id": "76208867000107-1-000694/2026",

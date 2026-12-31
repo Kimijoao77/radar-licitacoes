@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2026-12-30T14:06:33-03:00",
+ "gerado_em": "2026-12-31T14:18:29-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -34,22 +34,22 @@
   ]
  },
  "coleta": {
-  "chamadas": 28,
+  "chamadas": 29,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1395,
+  "recebidos": 1403,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1266,
+  "fora_da_regiao": 1279,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
  "por_ramo": {
-  "Construção e obras": 26,
-  "Outros": 21,
+  "Construção e obras": 25,
   "Serviços gerais": 20,
+  "Outros": 19,
   "Alimentos": 14,
-  "Saúde": 12,
   "Móveis e equipamentos": 11,
+  "Saúde": 10,
   "Veículos, peças e pneus": 8,
   "Agro e jardinagem": 5,
   "Limpeza e higiene": 4,
@@ -59,76 +59,6 @@
   "Papelaria e escritório": 1
  },
  "itens": [
-  {
-   "id": "76208479000118-1-000017/2026",
-   "orgao": "MUNICIPIO DE ASSIS CHATEAUBRIAND",
-   "cidade": "Assis Chateaubriand",
-   "uf": "PR",
-   "objeto": "CREDENCIAMENTO DE PESSOA JURIDICA DESTINADO A AQUISICAO DE MATERIAIS DE CONSTRUCAO  ELETRICOS  HIDRAULICOS  SERRALHERIA  FERRAMENTAS E INSUMOS CORRELATOS  PARA MANUTENCAO PREDIAL  A SEREM ADQUIRIDOS SOB DEMANDA PELO MUNICIPIO DE ASSIS CHATEAUBRIAND PR",
-   "modalidade": "Credenciamento",
-   "valor": 6000000.0,
-   "encerra": "2026-12-31T00:00:00-03:00",
-   "publicado": "2026-02-11T14:04:08-03:00",
-   "ramo": "Construção e obras",
-   "link": "https://pncp.gov.br/app/editais/76208479000118/2026/17",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE ASSIS CHATEAUBRIAND (Assis Chateaubriand/PR)\n\nCREDENCIAMENTO DE PESSOA JURIDICA DESTINADO A AQUISICAO DE MATERIAIS DE CONSTRUCAO  ELETRICOS  HIDRAULICOS  SERRALHERIA  FERRAMENTAS E INSUMOS CORRELATOS  PARA MANUTENCAO PREDIAL  A SEREM ADQUIRIDOS SOB DEMANDA PELO MUNICIPIO DE ASSIS CHATEAUBRIAND PR\nValor estimado: R$ 6.000.000,00\nPropostas até: 31/12/2026 às 00h00\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/76208479000118/2026/17"
-  },
-  {
-   "id": "76208479000118-1-000020/2026",
-   "orgao": "MUNICIPIO DE ASSIS CHATEAUBRIAND",
-   "cidade": "Assis Chateaubriand",
-   "uf": "PR",
-   "objeto": "credenciamento de clinicas veterinarias aptas a prestar  sob demanda  servicos veterinarios destinados ao atendimento de animais de pequeno  medio e grande porte no Municipio de Assis Chateaubriand PR",
-   "modalidade": "Credenciamento",
-   "valor": 6934822.65,
-   "encerra": "2026-12-31T00:00:00-03:00",
-   "publicado": "2026-02-26T08:24:55-03:00",
-   "ramo": "Outros",
-   "link": "https://pncp.gov.br/app/editais/76208479000118/2026/20",
-   "mensagem": "🔔 *Nova oportunidade para você*\nMUNICIPIO DE ASSIS CHATEAUBRIAND (Assis Chateaubriand/PR)\n\ncredenciamento de clinicas veterinarias aptas a prestar  sob demanda  servicos veterinarios destinados ao atendimento de animais de pequeno  medio e grande porte no Municipio de Assis Chateaubriand PR\nValor estimado: R$ 6.934.822,65\nPropostas até: 31/12/2026 às 00h00\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/76208479000118/2026/20"
-  },
-  {
-   "id": "00879976000186-1-000049/2025",
-   "orgao": "CONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR",
-   "cidade": "Medianeira",
-   "uf": "PR",
-   "objeto": "Credenciamento e possível contratação de Pessoas Jurídicas para prestação de serviços nas áreas de especialidades médicas, serviços odontológicos, dentre outros atendimentos da área de saúde, tais como: exames laboratoriais e de imagens, fonoaudiologia, fisioterapia, cirurgias ambulatoriais, de interesse do CISI/usuário/SUS, a serem realizados nos consultórios, clínicas particulares, nos ambulatórios e/ou nas dependências do CISI para o exercício de 2026.",
-   "modalidade": "Inexigibilidade",
-   "valor": 15896765.72,
-   "encerra": "2026-12-31T08:00:00-03:00",
-   "publicado": "2025-11-19T16:10:25-03:00",
-   "ramo": "Saúde",
-   "link": "https://pncp.gov.br/app/editais/00879976000186/2025/49",
-   "mensagem": "🔔 *Nova oportunidade para você*\nCONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR (Medianeira/PR)\n\nCredenciamento e possível contratação de Pessoas Jurídicas para prestação de serviços nas áreas de especialidades médicas, serviços odontológicos, dentre outros atendimentos da área de saúde, tais como: exames laboratoriais e de imagens, fonoaudiologia, fisioterapia, cirurgias am…\nValor estimado: R$ 15.896.765,72\nPropostas até: 31/12/2026 às 08h00\nTipo: Inexigibilidade\n\nEdital: https://pncp.gov.br/app/editais/00879976000186/2025/49"
-  },
-  {
-   "id": "00879976000186-1-000009/2026",
-   "orgao": "CONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR",
-   "cidade": "Medianeira",
-   "uf": "PR",
-   "objeto": "Credenciamento e possível contratação de empresas especializadas em serviços de fonoaudiologia, para fornecimento de aparelhos de amplificação sonora individual e serviços, à pacientes com perdas auditivas de graus leve, moderado e alto.",
-   "modalidade": "Inexigibilidade",
-   "valor": 818400.0,
-   "encerra": "2026-12-31T08:00:00-03:00",
-   "publicado": "2026-05-06T10:02:28-03:00",
-   "ramo": "Outros",
-   "link": "https://pncp.gov.br/app/editais/00879976000186/2026/9",
-   "mensagem": "🔔 *Nova oportunidade para você*\nCONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR (Medianeira/PR)\n\nCredenciamento e possível contratação de empresas especializadas em serviços de fonoaudiologia, para fornecimento de aparelhos de amplificação sonora individual e serviços, à pacientes com perdas auditivas de graus leve, moderado e alto.\nValor estimado: R$ 818.400,00\nPropostas até: 31/12/2026 às 08h00\nTipo: Inexigibilidade\n\nEdital: https://pncp.gov.br/app/editais/00879976000186/2026/9"
-  },
-  {
-   "id": "00394452000103-1-002371/2026",
-   "orgao": "COMANDO DO EXERCITO",
-   "cidade": "Cascavel",
-   "uf": "PR",
-   "objeto": "O objeto deste Edital é o credenciamento, no Estado Paraná de Organizações Civis de Saúde (OCS) e de Profissionais de Saúde Autônomos (PSA) para a prestação de serviços médico-hospitalares, domiciliares, odontológicos, laboratoriais, terapias e de exames diagnósticos em geral, aos militares e dependentes que tiverem direito à assistência médico-hospitalar, nos termos do artigos 74 e 79 da Lei nº 14.133, de 2021, no Decreto nº 11.878, de 2024 , e respectiva regulamentação.",
-   "modalidade": "Credenciamento",
-   "valor": 12000000.0,
-   "encerra": "2026-12-31T09:42:00-03:00",
-   "publicado": "2026-02-10T10:38:00-03:00",
-   "ramo": "Saúde",
-   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/2371",
-   "mensagem": "🔔 *Nova oportunidade para você*\nCOMANDO DO EXERCITO (Cascavel/PR)\n\nO objeto deste Edital é o credenciamento, no Estado Paraná de Organizações Civis de Saúde (OCS) e de Profissionais de Saúde Autônomos (PSA) para a prestação de serviços médico-hospitalares, domiciliares, odontológicos, laboratoriais, terapias e de exames diagnósticos em geral, ao…\nValor estimado: R$ 12.000.000,00\nPropostas até: 31/12/2026 às 09h42\nTipo: Credenciamento\n\nEdital: https://pncp.gov.br/app/editais/00394452000103/2026/2371"
-  },
   {
    "id": "76208842000103-1-000001/2026",
    "orgao": "MUNICIPIO DE CATANDUVAS",

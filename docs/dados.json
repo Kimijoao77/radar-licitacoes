@@ -1,6 +1,6 @@
 {
  "exemplo": false,
- "gerado_em": "2027-01-01T14:33:43-03:00",
+ "gerado_em": "2027-01-02T13:23:58-03:00",
  "fonte": "PNCP — API de consultas (contratações com propostas abertas)",
  "regiao": {
   "uf": "PR",
@@ -37,9 +37,9 @@
   "chamadas": 28,
   "erros": [],
   "modo": "todas as modalidades de uma vez",
-  "recebidos": 1378,
+  "recebidos": 1379,
   "fora_do_estado": 0,
-  "fora_da_regiao": 1268,
+  "fora_da_regiao": 1269,
   "prazo_encerrado": 0,
   "repetidos": 0
  },
